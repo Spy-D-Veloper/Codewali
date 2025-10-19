@@ -1,0 +1,3 @@
+- make it compatible and look good in mobile\
+- You have used shapes in the place of characters example in the return to ayodhya game, you need to make it look like a game, let me know if you need any images and make sure all the games are working properly. You need to use sprites, images, not just emojis
+- I website sometimes has problem to load, it shows white page and sometimes it is struck

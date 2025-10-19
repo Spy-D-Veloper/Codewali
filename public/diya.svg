@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Diya base -->
+  <ellipse cx="50" cy="70" rx="35" ry="15" fill="#FFB300" opacity="0.8"/>
+  
+  <!-- Diya body -->
+  <path d="M 25 70 Q 25 50 50 45 Q 75 50 75 70" fill="#FF6F00"/>
+  
+  <!-- Diya rim -->
+  <ellipse cx="50" cy="45" rx="25" ry="8" fill="#FFD700"/>
+  
+  <!-- Wick -->
+  <rect x="48" y="35" width="4" height="15" fill="#8B4513" rx="2"/>
+  
+  <!-- Flame -->
+  <path d="M 50 25 Q 45 30 50 40 Q 55 30 50 25" fill="#FF6F00"/>
+  <path d="M 50 27 Q 47 31 50 37 Q 53 31 50 27" fill="#FFD700"/>
+  
+  <!-- Glow effect -->
+  <circle cx="50" cy="32" r="15" fill="#FFB300" opacity="0.3"/>
+  <circle cx="50" cy="32" r="20" fill="#FFB300" opacity="0.1"/>
+</svg>

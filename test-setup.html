@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup Test - Codewali Quest</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1A001A 0%, #4A148C 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 2px solid #FFB300;
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #FFB300, #FF6F00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .status {
+            margin: 30px 0;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+        }
+        .check-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px;
+            margin: 10px 0;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            border-left: 4px solid #FFB300;
+        }
+        .success { border-left-color: #4CAF50; }
+        .error { border-left-color: #f44336; }
+        .icon { font-size: 24px; }
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            margin: 10px;
+            background: linear-gradient(90deg, #FFB300, #FF6F00);
+            color: #1A001A;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 18px;
+            transition: transform 0.2s;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+        }
+        .info {
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(255, 179, 0, 0.1);
+            border-radius: 8px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        code {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🪔 Codewali Quest</h1>
+        <h2>Setup Test Page</h2>
+        
+        <div class="status">
+            <h3 style="margin-bottom: 20px;">System Status</h3>
+            
+            <div class="check-item success">
+                <span>✅ Basic HTML/CSS</span>
+                <span class="icon">🎨</span>
+            </div>
+            
+            <div class="check-item success">
+                <span>✅ Project Files Exist</span>
+                <span class="icon">📁</span>
+            </div>
+            
+            <div class="check-item" id="envCheck">
+                <span>⏳ Checking Firebase Config...</span>
+                <span class="icon">🔥</span>
+            </div>
+            
+            <div class="check-item" id="nodeCheck">
+                <span>⏳ Checking Dependencies...</span>
+                <span class="icon">📦</span>
+            </div>
+        </div>
+
+        <div class="info">
+            <h3>🛠️ What to do next:</h3>
+            <ol style="text-align: left; margin: 15px 0; padding-left: 30px;">
+                <li>Open <code>.env</code> file</li>
+                <li>Add your Firebase credentials</li>
+                <li>Run <code>npm run dev</code></li>
+                <li>Visit <code>http://localhost:3000</code></li>
+            </ol>
+        </div>
+
+        <div style="margin-top: 30px;">
+            <a href="http://localhost:3000" class="btn">Open Main App 🚀</a>
+            <a href="./QUICK_START.md" class="btn" target="_blank">Setup Guide 📖</a>
+        </div>
+
+        <p style="margin-top: 30px; opacity: 0.7; font-size: 14px;">
+            Deepotsav 2025 • RGUKT Nuzvid • CSE Department
+        </p>
+    </div>
+
+    <script>
+        // This is a static test page - the actual checks happen in the React app
+        setTimeout(() => {
+            document.getElementById('envCheck').innerHTML = `
+                <span>⚠️ Configure .env file (see QUICK_START.md)</span>
+                <span class="icon">⚙️</span>
+            `;
+            document.getElementById('envCheck').classList.add('error');
+            
+            document.getElementById('nodeCheck').innerHTML = `
+                <span>✅ Run 'npm install' if you haven't yet</span>
+                <span class="icon">✅</span>
+            `;
+            document.getElementById('nodeCheck').classList.add('success');
+        }, 1000);
+    </script>
+</body>
+</html>

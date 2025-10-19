@@ -1,0 +1,57 @@
+/* Additional global styles */
+.game-canvas {
+  border: 3px solid #FFB300;
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(255, 179, 0, 0.5);
+}
+
+.level-card-glow {
+  position: relative;
+}
+
+.level-card-glow::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, #FFB300, #FF6F00, #E91E63, #FFB300);
+  border-radius: 18px;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s;
+  animation: rotate 4s linear infinite;
+}
+
+.level-card-glow:hover::before {
+  opacity: 1;
+}
+
+@keyframes rotate {
+  0% {
+    filter: hue-rotate(0deg);
+  }
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}
+
+.firework {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  animation: firework 1s ease-out forwards;
+}
+
+@keyframes firework {
+  0% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--x), var(--y));
+    opacity: 0;
+  }
+}

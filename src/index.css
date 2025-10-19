@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-white font-inter overflow-x-hidden;
+  }
+  
+  * {
+    @apply box-border;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary to-secondary text-background 
+           font-bold py-3 px-8 rounded-full 
+           hover:scale-105 active:scale-95 
+           transition-all duration-300 
+           shadow-lg hover:shadow-2xl
+           animate-glow;
+  }
+  
+  .btn-secondary {
+    @apply bg-gradient-to-r from-accent to-primary text-white 
+           font-semibold py-2 px-6 rounded-full 
+           hover:scale-105 active:scale-95 
+           transition-all duration-300;
+  }
+  
+  .card {
+    @apply bg-gradient-to-br from-deepPurple to-background 
+           border-2 border-primary/30 rounded-2xl p-6 
+           shadow-xl backdrop-blur-sm;
+  }
+  
+  .card-locked {
+    @apply bg-gradient-to-br from-gray-800 to-gray-900 
+           border-2 border-gray-600 rounded-2xl p-6 
+           shadow-xl opacity-60 cursor-not-allowed;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 rounded-lg 
+           bg-white/10 border-2 border-primary/30 
+           text-white placeholder-gray-400 
+           focus:outline-none focus:border-primary 
+           transition-all duration-300;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary via-gold to-secondary 
+           bg-clip-text text-transparent font-bold;
+  }
+  
+  .diya-glow {
+    @apply relative;
+    filter: drop-shadow(0 0 10px rgba(255, 179, 0, 0.8));
+  }
+}
+
+/* Custom animations */
+@keyframes sparkle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.8); }
+}
+
+.animate-sparkle {
+  animation: sparkle 1.5s ease-in-out infinite;
+}
+
+/* Diwali particles background */
+.particles-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.content-wrapper {
+  position: relative;
+  z-index: 1;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1A001A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #FFB300, #FF6F00);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #FFD700, #FFB300);
+}
